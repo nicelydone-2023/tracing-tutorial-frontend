@@ -1,7 +1,7 @@
 {
   "name": "tracing-tutorial-frontend",
   "private": true,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "type": "module",
   "description": "Sample React frontend for the Sentry getting-started tutorial.",
   "scripts": {
